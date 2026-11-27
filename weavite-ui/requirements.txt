@@ -1,0 +1,4 @@
+gradio>=5.40,<6
+weaviate-client==4.9.6
+python-dotenv
+openai
